@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #0a0f1c, #111827, #1f2937);
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,212,255,0.3), transparent 70%);
+    top: -200px;
+    left: -200px;
+    filter: blur(100px);
+}
+
+body::after {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,114,255,0.3), transparent 70%);
+    bottom: -200px;
+    right: -200px;
+    filter: blur(100px);
+}
+
+.navbar {
+    background: rgba(0, 0, 0, 0.7) !important;
+    backdrop-filter: blur(12px);
+}
+
+#inicio {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    margin: 20px;
+    padding: 40px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.2);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+h1, h2, h5 {
+    color: #38bdf8;
+}
+
+.carousel img {
+    border-radius: 20px;
+    opacity: 0.95;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 212, 255, 0.3);
+}
+
+form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+input, textarea {
+    background: rgba(102, 91, 255, 0.1)!important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: rgb(255, 0, 0) !important
+}
+
+input::placeholder, textarea::placeholder {
+    color: #aaa;
+}
+
+.btn {
+    background: linear-gradient(45deg, #38bdf8, #2563eb);
+    border: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+footer {
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    h1, h2, h5, p, label {
+    color: #ffffff !important;
+}
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+.card {
+    color: white !important;
+}
+
+.form-control {
+    color: white !important;
+}
+
+.form-control:fous {
+    color: white !important;
+}
+
+::placeholder {
+    color: #ffffff !important;
+    }
+
+.video-card {
+    max-width: 700px;
+    margin: auto;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+    text-align: center;
+}
+
+.video-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(56,189,248,0.6);
+}
+
+.video-card iframe {
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+    border: none;
+}
+
+.video-card p {
+    margin-top: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+    transform: scale(1.5);
+}
+.btn-volver {
+    display: inline-block;
+    padding: 10px 18px;
+    background: rgba(255,255,255,0.05);
+    color: #38bdf8;
+    border: 1px solid rgba(56,189,248,0.4);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.btn-volver:hover {
+    background: rgba(56,189,248,0.2);
+    color: white;
+    box-shadow: 0 0 15px rgba(56,189,248,0.6);
+    transform: translateX(-5px);
+}
